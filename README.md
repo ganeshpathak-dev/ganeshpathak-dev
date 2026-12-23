@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**ganeshpathak-dev/ganeshpathak-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Ganesh Pathak 👋
 
-Here are some ideas to get you started:
+### B.Tech ECE Student | Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Pursuing B.Tech in Electronics and Communication Engineering at Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur.
+💻 Interested in Software Development, Problem Solving and Artificial Intelligence.
+
+### 🚀 Currently Learning
+
+- C++ and Data Structures & Algorithms
+- Problem Solving and Competitive Programming
+- JavaScript and Web Development
+- Exploring AI Integration
+
+### 🎯 My Goals
+
+- Strengthen my DSA and problem-solving skills.
+- Build practical software development projects.
+- Contribute to open-source projects.
+- Grow as a Software Engineer.
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Ganesh Pathak](https://www.linkedin.com/in/ganesh-pathak-43065a286/)
+- GitHub: [@ganeshpathak-dev](https://github.com/ganeshpathak-dev)
+
+---
+
+⭐ Thanks for visiting my profile!
